@@ -1,0 +1,6 @@
+{
+  "name": "대학생 밸런스 게임",
+  "description": "모바일에 최적화된 대학생 선배 밸런스 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
